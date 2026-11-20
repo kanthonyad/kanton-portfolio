@@ -74,7 +74,7 @@ const PROJECTS = [
     strategy: "Even though thrifting culture is booming with Gen Z, they're simply not shopping at The Salvation Army. So we developed a whole new kind of thrift store, and opened it on Roblox — creating the world's first marketplace to buy and donate secondhand digital clothes.",
     results: "700K daily store visits. 43% more playing time vs. average Roblox game.",
     credits: "AD: Kyle Anthony / CW: Deidre Lichty / Development: The Gang",
-    tags: ["D&AD Wood Pencil"]
+    tags: ["D&AD Wood Pencil", "3x Clio"]
   },
   {
     id: 4,
