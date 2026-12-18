@@ -1000,7 +1000,7 @@ export default function App() {
                 </p>
                 <div className="pt-2 flex flex-wrap gap-4">
                   <a
-                    href="https://www.linkedin.com/in/propaganic/"
+                    href="https://www.linkedin.com/in/prettygood/"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="px-6 py-3 border border-white/20 text-white font-mono text-xs uppercase tracking-widest rounded-full hover:border-[#22D3EE] hover:text-[#22D3EE] transition-colors inline-flex items-center gap-2"
@@ -1059,7 +1059,7 @@ export default function App() {
                     <Mail size={24} aria-hidden="true" />
                   </a>
                   <a
-                    href="https://www.linkedin.com/in/propaganic/"
+                    href="https://www.linkedin.com/in/prettygood/"
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label="Kyle Anthony on LinkedIn"
