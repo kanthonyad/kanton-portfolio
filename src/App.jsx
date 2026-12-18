@@ -72,7 +72,7 @@ const PROJECTS = [
     title: 'A Chiefs Love Story',
     client: 'Kansas City Chiefs',
     category: 'Fan Engagement',
-    posterTime: 3,
+    posterTime: 17,
     heroAlt: 'Still frame from A Chiefs Love Story spoof Hallmark movie trailer for the Kansas City Chiefs',
     primaryMedia:
       'https://res.cloudinary.com/drmuuarxv/video/upload/v1766375412/ChiefsLoveStory_CaseStudy_jl6j7p.mp4',
@@ -101,7 +101,7 @@ const PROJECTS = [
     title: 'Unfinished Legacies',
     client: 'Kansas City',
     category: 'Social Influencer',
-    posterTime: 3,
+    posterTime: 84,
     heroAlt: 'Still frame from the Unfinished Legacies fentanyl awareness campaign film for Kansas City',
     primaryMedia:
       'https://res.cloudinary.com/drmuuarxv/video/upload/v1776790990/2_UNFINISHED_LEGACIES_CaseFilm_ddfxud.mp4',
@@ -134,7 +134,7 @@ const PROJECTS = [
     title: 'Thrift Score',
     client: 'The Salvation Army',
     category: 'Gaming',
-    posterTime: 3,
+    posterTime: 17,
     heroAlt: 'Still frame from Thrift Score, The Salvation Army secondhand marketplace on Roblox',
     primaryMedia:
       'https://res.cloudinary.com/drmuuarxv/video/upload/v1776790605/TSA_ThriftScore_SM_uuljm5.mp4',
@@ -153,7 +153,7 @@ const PROJECTS = [
     title: 'Any Reason Is A Good Reason',
     client: 'The Salvation Army',
     category: 'Video',
-    posterTime: 3,
+    posterTime: 19,
     heroAlt: 'Still frame from Any Reason Is A Good Reason spot for The Salvation Army Thrift Stores',
     primaryMedia:
       'https://res.cloudinary.com/drmuuarxv/video/upload/v1767054497/TSA_ONEUP_60_dvv0dv.mp4',
@@ -161,7 +161,7 @@ const PROJECTS = [
       {
         url: 'https://res.cloudinary.com/drmuuarxv/video/upload/v1767067594/TSA_LIKESHARE_30_ndki1p.mp4',
         alt: 'Any Reason Is A Good Reason 30-second Like/Share spot',
-        posterTime: 3
+        posterTime: 19
       }
     ],
     strategy:
@@ -179,7 +179,7 @@ const PROJECTS = [
     title: 'The Thrift That Got Away',
     client: 'The Salvation Army',
     category: 'Creative Data',
-    posterTime: 3,
+    posterTime: 47,
     heroAlt: 'Still frame from The Thrift That Got Away data-driven campaign for The Salvation Army',
     primaryMedia:
       'https://res.cloudinary.com/drmuuarxv/video/upload/v1776790558/TTTGA_CaseFilm_pccn8e.mp4',
@@ -207,7 +207,7 @@ const PROJECTS = [
     title: 'The 3-Pete',
     client: 'Kansas City Chiefs',
     category: 'Fan Engagement',
-    posterTime: 3,
+    posterTime: 57,
     heroAlt: 'Still frame from The 3-Pete campaign for the Kansas City Chiefs',
     primaryMedia:
       'https://res.cloudinary.com/drmuuarxv/video/upload/v1767065955/CHIEFS_MAGIC_NUMBER_aiqcuh.mp4',
@@ -235,7 +235,7 @@ const PROJECTS = [
     title: 'Mission Mixtape',
     client: 'Dairy Queen',
     category: 'Social Activation',
-    posterTime: 3,
+    posterTime: 27,
     heroAlt: 'Still frame from Dairy Queen Mission Mixtape sweepstakes video',
     primaryMedia:
       'https://res.cloudinary.com/drmuuarxv/video/upload/v1767149357/DQ_MISSIONMIXTAPE_rfyf4m.mp4',
