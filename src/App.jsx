@@ -161,7 +161,7 @@ const PROJECTS = [
       {
         url: 'https://res.cloudinary.com/drmuuarxv/video/upload/v1767067594/TSA_LIKESHARE_30_ndki1p.mp4',
         alt: 'Any Reason Is A Good Reason 30-second Like/Share spot',
-        posterTime: 19
+        posterTime: 20
       }
     ],
     strategy:
@@ -285,13 +285,11 @@ const PROJECTS = [
 ];
 
 const RECOGNITION_LIST = [
-  'Cannes Lions Shortlist',
-  'D&AD Wood Pencil',
+  'Cannes Lions',
+  'D&AD',
   'The One Show',
   'Clio Awards',
-  'AdAge',
-  'LBB',
-  'Ads of the World'
+  'Communication Arts'
 ];
 
 const MARQUEE_IMAGES = [
@@ -875,7 +873,7 @@ export default function App() {
 
         <div className="relative z-10 max-w-6xl w-full text-center md:text-left">
           <p className="font-mono text-[#22D3EE] text-sm uppercase tracking-[0.3em] mb-8 motion-fade-up">
-            Portfolio Vol. 21
+            Portfolio Vol. 22
           </p>
           <h1 className="text-4xl md:text-6xl lg:text-7xl font-normal leading-[1.1] text-white tracking-tight motion-fade-up-delay-1">
             Kyle Anthony is a <span className="text-[#A855F7]">pretty good art director</span> and also{' '}
@@ -998,7 +996,7 @@ export default function App() {
                   Kyle Anthony is an Alaskan educated in Colorado living in Missouri in the city of Kansas.
                 </p>
                 <p className="text-lg text-slate-400 font-serif leading-relaxed">
-                  Art director and copywriter focused on earned-first ideas, fan engagement, film, gaming, and creative data — recognized by Cannes Lions, D&amp;AD, The One Show, and Clio Awards.
+                  Hybrid creative focused on earned-first ideas, fan engagement, film, gaming, and creative data — recognized by Cannes Lions, D&amp;AD, The One Show, and Clio Awards.
                 </p>
                 <div className="pt-2 flex flex-wrap gap-4">
                   <a
