@@ -1,1 +1,138 @@
 @import "tailwindcss";
+
+:root {
+  --scroll-y: 0px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Alegreya', Georgia, serif;
+  background-color: #0F172A;
+}
+
+.font-mono {
+  font-family: 'Roboto Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.font-serif {
+  font-family: 'Alegreya', Georgia, serif;
+}
+
+.parallax-bg {
+  transform: translateY(calc(var(--scroll-y) * 0.2));
+  will-change: transform;
+}
+
+.parallax-text {
+  transform: translateY(calc(var(--scroll-y) * -0.1));
+  will-change: transform;
+}
+
+@keyframes marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  animation: marquee 28s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+/* Entrance animations (replaces missing tailwindcss-animate utilities) */
+@keyframes enter-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes enter-fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes enter-zoom {
+  from {
+    opacity: 0;
+    transform: scale(0.96) translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes enter-slide-right {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+.motion-fade-up {
+  animation: enter-fade-up 0.75s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.motion-fade-up-delay-1 {
+  animation: enter-fade-up 0.85s cubic-bezier(0.22, 1, 0.36, 1) 0.12s both;
+}
+
+.motion-fade-up-delay-2 {
+  animation: enter-fade-up 0.85s cubic-bezier(0.22, 1, 0.36, 1) 0.24s both;
+}
+
+.motion-fade {
+  animation: enter-fade 0.25s ease-out both;
+}
+
+.motion-zoom {
+  animation: enter-zoom 0.35s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.motion-slide-right {
+  animation: enter-slide-right 0.3s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .animate-marquee,
+  .animate-pulse,
+  .animate-ping,
+  .motion-fade-up,
+  .motion-fade-up-delay-1,
+  .motion-fade-up-delay-2,
+  .motion-fade,
+  .motion-zoom,
+  .motion-slide-right {
+    animation: none !important;
+  }
+
+  .parallax-bg,
+  .parallax-text {
+    transform: none !important;
+    will-change: auto;
+  }
+}
